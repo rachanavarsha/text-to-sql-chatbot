@@ -1,0 +1,10 @@
+numpy
+pandas
+fastapi[standard]
+google-cloud-aiplatform
+jinja2
+uvicorn
+pyarrow
+python-multipart
+tabulate
+db-dtypes
